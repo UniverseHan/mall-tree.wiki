@@ -14,7 +14,8 @@
 ### 서버
 * 개발 언어 : Java
 * 개발 환경 : 스프링 프레임워크
-
+* DB : MYSQL 
+* JPA : Hibernate
 
 
 ## References

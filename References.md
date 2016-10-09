@@ -1,6 +1,3 @@
-# References
-
-
 ### Naver D2 - Android의 HTTP 클라이언트 라이브러리(post)
 http://d2.naver.com/helloworld/377316
 

@@ -52,8 +52,9 @@ RssChannelHttpMessageConverter
 참고 : http://springsource.tistory.com/89  
   
   
-### Spring Docs ☞ http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html#consumes--  
-##consumes  
+### Spring Docs (consumes) ☞ http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html#consumes--  
+
+####consumes  
   
 public abstract String[] consumes  
   
